@@ -1,6 +1,6 @@
 # Issue tracker: GitHub
 
-As issues e especificações deste repositório ficam no GitHub Issues (`Thur-sylva/quebra_mundo`). Use a CLI `gh` para todas as operações.
+As issues e especificações deste repositório ficam no GitHub Issues (`Thur-sylva/Quebra_mundo1`). Use a CLI `gh` para todas as operações.
 
 ## Convenções
 

@@ -8,7 +8,7 @@
 
 ### Issue tracker
 
-Issues e especificações são rastreadas no GitHub Issues (`Thur-sylva/quebra_mundo`) usando a CLI `gh`. Veja `docs/agents/issue-tracker.md`.
+Issues e especificações são rastreadas no GitHub Issues (`Thur-sylva/Quebra_mundo1`) usando a CLI `gh`. Veja `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

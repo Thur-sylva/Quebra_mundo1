@@ -1,0 +1,33 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# Variáveis de ambiente locais
+.env
+.env.local
+.env.*.local
+
+# Banco local / logs / sistema
+*.db
+*.sqlite3
+*.log
+.DS_Store
+Thumbs.db
